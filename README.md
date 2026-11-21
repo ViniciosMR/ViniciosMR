@@ -1,32 +1,24 @@
-## 👋 Hello, I’m Vinicios Riboldi
+## 👋 Hello, I'm Vinicios Riboldi
 
-I'm a student of **Analysis and Systems Development** and currently in transition to the **Fullstack Development** area.
+IT Infrastructure Analyst (level 3) based in São Paulo, Brazil, with a background in Analysis and Systems Development. I'm building on my infrastructure experience and exploring AI applied to IT support.
 
-### 💼 Professional background
+## 💼 Professional background
 
-I work in a **critical support environment**, dealing with systems,
-software and infrastructure issues in high-demand scenarios. This experience strengthened my problem-solving skills and technical mindset.
+I work in critical support environments, handling systems, software and infrastructure issues in high-demand scenarios. Over the years I've gone from service desk to level 3 support, which sharpened my troubleshooting and incident-handling skills.
 
-## 🛠 Tech stack
+## 🛠️ Tech stack
 
-- HTML | CSS | JavaScript |
-- Java | MySQL
-- Git & Github
+- **Infrastructure & support:** Windows, PowerShell, ITSM / incident management
+- **Languages:** Python | Java | JavaScript | HTML | CSS
+- **Data:** PostgreSQL | MySQL | Power BI
+- **Tools:** Git & GitHub
 
+## 🚀 What I'm doing now
 
+- Building an **IT support assistant with RAG**: a chatbot that answers support questions citing internal docs (Python, Chroma, OpenRouter)
+- Studying AI and Generative AI (IBM and Oracle certifications)
+- Organizing my projects and building a professional portfolio here on GitHub
 
-### 🚀 What I’m doing now
+## 📫 Contact
 
-- Building Frontend and Fullstack study projects
-- Improving code organization and best practices
-- Structuring a  professional portfolio on Github
-
-### 📫 Contact
-
-- LinkedIn:<www.linkedin.com/in/viniciosriboldi
-
-
-<!---
-ViniciosMR/ViniciosMR is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- LinkedIn: [linkedin.com/in/viniciosriboldi](https://www.linkedin.com/in/viniciosriboldi)
