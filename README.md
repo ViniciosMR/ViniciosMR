@@ -1,82 +1,62 @@
-Olá! Eu sou Vinicios Martins 👋
-Analista de Infraestrutura de TI | Python Developer | AI & AIOps Enthusiast
-Profissional de tecnologia com experiência em infraestrutura de TI, ambientes críticos, suporte avançado N2/N3, administração de servidores, redes, armazenamento, backups e gestão de incidentes.
+# Olá, sou Vinicios Martins 👋
 
-Atualmente direcionando minha carreira para o desenvolvimento de software, automação inteligente e Inteligência Artificial aplicada à tecnologia, combinando experiência operacional com desenvolvimento de soluções práticas.
+**Analista de Infraestrutura de TI | Desenvolvedor Python | Inteligência Artificial**
 
-🚀 Sobre mim
-🖥️ Experiência em infraestrutura de TI e ambientes corporativos de alta criticidade.
+Sou profissional de TI, com experiência em infraestrutura, suporte N2/N3 e administração de ambientes corporativos. Ao longo da minha trajetória, trabalhei com servidores, redes, armazenamento, backups e resolução de incidentes em ambientes críticos.
 
-🐍 Desenvolvimento de aplicações e automações com Python.
+Tenho direcionado meus estudos e projetos para desenvolvimento de software e Inteligência Artificial, buscando ampliar minha atuação além da infraestrutura tradicional.
 
-🤖 Estudos e projetos envolvendo Inteligência Artificial Generativa, LLMs e RAG.
+### Sobre mim
 
-⚙️ Desenvolvimento de APIs REST utilizando FastAPI.
+- Experiência com infraestrutura de TI e suporte avançado.
+- Desenvolvimento de scripts e aplicações com Python.
+- Conhecimentos em Java, JavaScript e React.
+- SQL, PostgreSQL e modelagem de dados.
+- Desenvolvimento de APIs REST com FastAPI.
+- Estudos em IA Generativa, LLMs e RAG.
+- Interesse em automação, AIOps e aplicação de IA em operações de TI.
 
-🗄️ Experiência com SQL, PostgreSQL e modelagem de dados.
+### Tecnologias
 
-📊 Conhecimentos em análise de dados e Power BI.
+**Linguagens e desenvolvimento**
 
-🔄 Interesse em automação de processos, AIOps e observabilidade.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-💡 Sempre explorando novas tecnologias e construindo projetos para resolver problemas reais.
+**Banco de dados e análise**
 
-🛠️ Tecnologias e ferramentas
-Linguagens e desenvolvimento
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
+**Ferramentas**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+### Projetos
 
+**AIOps – Intelligent Infrastructure Monitoring**
 
+Projeto de monitoramento de infraestrutura com Python e FastAPI, incluindo coleta de métricas e gerenciamento de alertas.
 
+**Assistente de Suporte de TI com RAG**
 
+Projeto de aplicação de IA para auxiliar no atendimento e na resolução de problemas técnicos, utilizando recuperação de informações.
 
-Dados e banco de dados
+**Automação de Análise de Currículos**
 
+Automação que compara currículos com descrições de vagas e apresenta informações sobre compatibilidade e requisitos profissionais.
 
+### Contato
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/viniciosriboldi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ViniciosMR)
 
+---
 
-APIs, ferramentas e infraestrutura
+Atualmente, estou focado em aprender, desenvolver projetos próprios e explorar novas possibilidades na área de tecnologia.
 
-
-
-
-
-Inteligência Artificial
-
-IA Generativa e LLMs
-
-Retrieval-Augmented Generation (RAG)
-
-Prompt Engineering
-
-Integração com APIs de IA
-
-Automação inteligente e AIOps
-
-🔬 Projetos em destaque
-AIOps – Intelligent Infrastructure Monitoring
-
-Desenvolvimento de uma solução de monitoramento inteligente de infraestrutura utilizando Python e FastAPI, com coleta de métricas, identificação de anomalias e gerenciamento de alertas.
-
-Assistente de Suporte de TI com RAG
-
-Projeto voltado à aplicação de Inteligência Artificial em suporte técnico, utilizando recuperação de informações para contextualizar respostas e auxiliar na resolução de problemas.
-
-Automação de Análise de Currículos e Vagas
-
-Automação que analisa currículos e descrições de vagas, gerando informações sobre compatibilidade profissional e aderência aos requisitos das oportunidades.
-
-🎓 Formação e aprendizado
-Análise e Desenvolvimento de Sistemas.
-
-Certificações e cursos em Inteligência Artificial e Python.
-
-Estudos contínuos em desenvolvimento de software, IA aplicada e automação.
-
-📫 Vamos nos conectar?
-
-
-
-- LinkedIn: [linkedin.com/in/viniciosriboldi](https://www.linkedin.com/in/viniciosriboldi)
